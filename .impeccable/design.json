@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T22:27:18+07:00",
+  "title": "Design System: Bảng Con",
+  "extensions": {
+    "colorMeta": {
+      "marking-gold": {
+        "role": "primary",
+        "displayName": "Marking Gold",
+        "canonical": "#f2c655",
+        "tonalRamp": ["oklch(15.0% 0.069 87.6)", "oklch(26.0% 0.138 87.6)", "oklch(37.0% 0.138 87.6)", "oklch(48.0% 0.138 87.6)", "oklch(59.0% 0.138 87.6)", "oklch(70.0% 0.138 87.6)", "oklch(82.0% 0.138 87.6)", "oklch(93.0% 0.076 87.6)"]
+      },
+      "coral-strong": {
+        "role": "secondary",
+        "displayName": "Correction Coral",
+        "canonical": "#f2705f",
+        "tonalRamp": ["oklch(15.0% 0.082 29.4)", "oklch(26.0% 0.164 29.4)", "oklch(37.0% 0.164 29.4)", "oklch(48.0% 0.164 29.4)", "oklch(59.0% 0.164 29.4)", "oklch(70.0% 0.164 29.4)", "oklch(82.0% 0.164 29.4)", "oklch(93.0% 0.090 29.4)"]
+      },
+      "chalk-blue": {
+        "role": "tertiary",
+        "displayName": "Chalk Blue",
+        "canonical": "#a4d8f5",
+        "tonalRamp": ["oklch(15.0% 0.034 233.0)", "oklch(26.0% 0.067 233.0)", "oklch(37.0% 0.067 233.0)", "oklch(48.0% 0.067 233.0)", "oklch(59.0% 0.067 233.0)", "oklch(70.0% 0.067 233.0)", "oklch(82.0% 0.067 233.0)", "oklch(93.0% 0.037 233.0)"]
+      },
+      "chalk-100": {
+        "role": "neutral",
+        "displayName": "Chalk White",
+        "canonical": "#f1f5e9",
+        "tonalRamp": ["oklch(15.0% 0.008 121.8)", "oklch(26.0% 0.016 121.8)", "oklch(37.0% 0.016 121.8)", "oklch(48.0% 0.016 121.8)", "oklch(59.0% 0.016 121.8)", "oklch(70.0% 0.016 121.8)", "oklch(82.0% 0.016 121.8)", "oklch(93.0% 0.009 121.8)"]
+      },
+      "chalk-200": {
+        "role": "neutral",
+        "displayName": "Chalk Secondary",
+        "canonical": "#d3ddca",
+        "tonalRamp": ["oklch(15.0% 0.014 129.8)", "oklch(26.0% 0.028 129.8)", "oklch(37.0% 0.028 129.8)", "oklch(48.0% 0.028 129.8)", "oklch(59.0% 0.028 129.8)", "oklch(70.0% 0.028 129.8)", "oklch(82.0% 0.028 129.8)", "oklch(93.0% 0.015 129.8)"]
+      },
+      "ink-gold": {
+        "role": "neutral",
+        "displayName": "Gold Ink",
+        "canonical": "#2a1f07",
+        "tonalRamp": ["oklch(15.0% 0.021 84.2)", "oklch(26.0% 0.041 84.2)", "oklch(37.0% 0.041 84.2)", "oklch(48.0% 0.041 84.2)", "oklch(59.0% 0.041 84.2)", "oklch(70.0% 0.041 84.2)", "oklch(82.0% 0.041 84.2)", "oklch(93.0% 0.023 84.2)"]
+      },
+      "gold-line": {
+        "role": "primary",
+        "displayName": "Gold Edge",
+        "canonical": "#b98726",
+        "tonalRamp": ["oklch(15.0% 0.062 79.2)", "oklch(26.0% 0.123 79.2)", "oklch(37.0% 0.123 79.2)", "oklch(48.0% 0.123 79.2)", "oklch(59.0% 0.123 79.2)", "oklch(70.0% 0.123 79.2)", "oklch(82.0% 0.123 79.2)", "oklch(93.0% 0.068 79.2)"]
+      },
+      "slate-800": {
+        "role": "neutral",
+        "displayName": "Slate Board",
+        "canonical": "#1d332a",
+        "tonalRamp": ["oklch(15.0% 0.016 166.5)", "oklch(26.0% 0.033 166.5)", "oklch(37.0% 0.033 166.5)", "oklch(48.0% 0.033 166.5)", "oklch(59.0% 0.033 166.5)", "oklch(70.0% 0.033 166.5)", "oklch(82.0% 0.033 166.5)", "oklch(93.0% 0.018 166.5)"]
+      },
+      "pine-mid": {
+        "role": "neutral",
+        "displayName": "Pine Frame",
+        "canonical": "#a9703f",
+        "tonalRamp": ["oklch(15.0% 0.049 59.9)", "oklch(26.0% 0.097 59.9)", "oklch(37.0% 0.097 59.9)", "oklch(48.0% 0.097 59.9)", "oklch(59.0% 0.097 59.9)", "oklch(70.0% 0.097 59.9)", "oklch(82.0% 0.097 59.9)", "oklch(93.0% 0.053 59.9)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Chalk Display", "purpose": "Gate, result and teacher headings, tilted −0.6°." },
+      "equation": { "displayName": "Equation", "purpose": "The multiplication itself; the largest object on the drill." },
+      "body": { "displayName": "Body", "purpose": "Instructions, hints and prose; 46ch lede, 65–75ch elsewhere." },
+      "label": { "displayName": "Label", "purpose": "Brand tagline, field legends, table headers, result metadata." }
+    },
+    "shadows": [
+      { "name": "board-inset", "value": "inset 0 0 0 2px rgba(0,0,0,0.45), inset 0 2px 40px rgba(0,0,0,0.55)", "purpose": "The slate's stone edge." },
+      { "name": "board-lift", "value": "0 18px 42px -18px rgba(0,0,0,0.75)", "purpose": "Separates the board from the pine frame." },
+      { "name": "key-lip", "value": "0 2px 6px -3px rgba(0,0,0,0.7)", "purpose": "Keypad keys at rest." },
+      { "name": "primary-lip", "value": "inset 0 1px 0 rgba(255,250,230,0.65), 0 3px 0 rgba(120,80,12,0.55), 0 14px 26px -14px rgba(0,0,0,0.85)", "purpose": "The gold action's pressed-block depth." },
+      { "name": "focus-ring", "value": "0 0 0 2.5px #a4d8f5", "purpose": "Keyboard focus, drawn as an outline with a 3px offset." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.2, 1, 0.3, 1)", "purpose": "State transitions, tick fills, star stamps." },
+      { "name": "ease-out-quart", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Panels entering and the board wipe." },
+      { "name": "chalk-stroke", "value": "420ms ease-out, stroke-dashoffset 260 → 0", "purpose": "Drawing a tick or cross over the answer." },
+      { "name": "eraser-wipe", "value": "190ms", "purpose": "Clearing the board between problems." },
+      { "name": "reduced-motion", "value": "animation-duration: 0.01ms !important", "purpose": "prefers-reduced-motion collapses all motion." }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "620px" },
+      { "name": "short", "value": "760px (height)" },
+      { "name": "drill-column", "value": "780px" },
+      { "name": "teacher-column", "value": "860px" },
+      { "name": "board-max", "value": "1240px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action on a screen: Bắt đầu, Kiểm tra, Tạo link, Làm lại.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Bắt đầu</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 12px 22px; border: 2px solid #b98726; border-radius: var(--radius, 14px); background: linear-gradient(180deg, #f8dc8b, #f2c655 62%, #d8a83a); color: #2a1f07; font-family: 'Be Vietnam Pro', ui-sans-serif, system-ui, sans-serif; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255,250,230,0.65), 0 3px 0 rgba(120,80,12,0.55), 0 14px 26px -14px rgba(0,0,0,0.85); transition: background 150ms ease, border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease; } .ds-btn-primary:hover { background: linear-gradient(180deg, #ffe9a8, #f8dc8b 60%, #f2c655); border-color: #a9771f; } .ds-btn-primary:active { transform: translateY(2px); box-shadow: inset 0 1px 0 rgba(255,250,230,0.5), 0 1px 0 rgba(120,80,12,0.55), 0 6px 14px -10px rgba(0,0,0,0.8); } .ds-btn-primary:focus-visible { outline: 2.5px solid #a4d8f5; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet chalk-block action for copy, reroll, retry and summary.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Sao chép</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 12px 22px; border: 2px solid rgba(241,245,233,0.42); border-radius: var(--radius, 14px); background: rgba(241,245,233,0.04); color: #f1f5e9; font-family: 'Be Vietnam Pro', ui-sans-serif, system-ui, sans-serif; font-size: 1rem; font-weight: 600; cursor: pointer; box-shadow: 0 2px 10px -4px rgba(0,0,0,0.6); transition: background 150ms ease, border-color 150ms ease, transform 150ms ease; } .ds-btn-ghost:hover { background: rgba(241,245,233,0.1); border-color: rgba(241,245,233,0.7); } .ds-btn-ghost:active { transform: translateY(2px); } .ds-btn-ghost:focus-visible { outline: 2.5px solid #a4d8f5; outline-offset: 3px; }"
+    },
+    {
+      "name": "Keypad Key",
+      "kind": "custom",
+      "refersTo": "keypad-key",
+      "description": "A chalk-tinted number key, 3-column grid, 2px press travel.",
+      "html": "<button class=\"ds-key\" type=\"button\">7</button>",
+      "css": ".ds-key { display: grid; place-items: center; min-height: 56px; padding: 0; border: 1.5px solid rgba(241,245,233,0.3); border-radius: 12px; background: rgba(241,245,233,0.045); color: #f1f5e9; font-family: 'Shantell Sans', 'Be Vietnam Pro', ui-rounded, sans-serif; font-size: 1.4rem; font-weight: 500; cursor: pointer; box-shadow: 0 2px 6px -3px rgba(0,0,0,0.7); transition: background 120ms ease, transform 90ms ease, border-color 120ms ease; -webkit-tap-highlight-color: transparent; } .ds-key:hover { background: rgba(241,245,233,0.1); border-color: rgba(241,245,233,0.55); } .ds-key:active { transform: translateY(2px); background: rgba(241,245,233,0.16); } .ds-key:focus-visible { outline: 2.5px solid #a4d8f5; outline-offset: 3px; }"
+    },
+    {
+      "name": "Icon Toggle",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Music and sound toggles; 44px square, chalk tint, SVG stroke icon.",
+      "html": "<button class=\"ds-iconbtn\" type=\"button\" aria-pressed=\"true\" aria-label=\"Nhạc nền\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M9 18V6.4l9-2v11.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"6.4\" cy=\"18\" r=\"2.6\"/><circle cx=\"15.4\" cy=\"15.6\" r=\"2.6\"/></svg></button>",
+      "css": ".ds-iconbtn { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid rgba(241,245,233,0.22); border-radius: 12px; background: rgba(8,16,12,0.35); color: #d3ddca; cursor: pointer; transition: background 160ms ease, color 160ms ease, border-color 160ms ease; } .ds-iconbtn svg { width: 21px; height: 21px; } .ds-iconbtn:hover { background: rgba(241,245,233,0.1); color: #f1f5e9; } .ds-iconbtn[aria-pressed=\"true\"] { color: #f8dc8b; border-color: rgba(248,220,139,0.55); background: rgba(242,198,85,0.12); } .ds-iconbtn:focus-visible { outline: 2.5px solid #a4d8f5; outline-offset: 3px; }"
+    },
+    {
+      "name": "Chalk Text Field",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "Underlined chalk input; the name field runs at chalk display size.",
+      "html": "<label class=\"ds-field\" for=\"ds-name\">Tên của em</label><input class=\"ds-input\" id=\"ds-name\" type=\"text\" placeholder=\"viết tên lên bảng\">",
+      "css": ".ds-field { display: block; margin-bottom: 4px; color: #d3ddca; font-family: 'Be Vietnam Pro', ui-sans-serif, system-ui, sans-serif; font-size: 0.9rem; font-weight: 600; } .ds-input { display: block; width: 100%; border: 0; border-bottom: 2px solid rgba(211,221,202,0.45); border-radius: 0; background: transparent; color: #f1f5e9; caret-color: #f2c655; padding: 10px 2px 9px; font-family: 'Shantell Sans', 'Be Vietnam Pro', ui-rounded, sans-serif; font-size: 1.6rem; letter-spacing: 0.01em; transition: border-color 160ms ease, background 160ms ease; } .ds-input::placeholder { color: #93a790; opacity: 1; } .ds-input:hover { border-bottom-color: rgba(211,221,202,0.7); } .ds-input:focus { outline: none; border-bottom-color: #f2c655; background: rgba(242,198,85,0.05); }"
+    },
+    {
+      "name": "Chalk Tabs",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Recessed chalk well with the selected tab as a solid gold pill.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Trang\"><button class=\"ds-tab is-active\" role=\"tab\" aria-selected=\"true\">Làm bài</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Cô giáo</button></div>",
+      "css": ".ds-tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(8,16,12,0.45); box-shadow: inset 0 1px 3px rgba(0,0,0,0.5); } .ds-tab { min-height: 40px; padding: 9px 18px; border: 0; border-radius: 999px; background: transparent; color: #b6c7b1; font-family: 'Be Vietnam Pro', ui-sans-serif, system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: color 160ms ease, background 160ms ease; } .ds-tab:hover { color: #f1f5e9; background: rgba(241,245,233,0.07); } .ds-tab.is-active { color: #0f1a15; background: #f2c655; box-shadow: 0 2px 0 rgba(0,0,0,0.35), 0 8px 18px -10px rgba(0,0,0,0.9); } .ds-tab:focus-visible { outline: 2.5px solid #a4d8f5; outline-offset: 3px; }"
+    },
+    {
+      "name": "Chalk Tally",
+      "kind": "custom",
+      "refersTo": "chalk-tally",
+      "description": "One tick per problem: pending chalk, current chalk, right gold, wrong coral.",
+      "html": "<div class=\"ds-tally\" role=\"progressbar\" aria-label=\"Tiến độ\" aria-valuemin=\"0\" aria-valuemax=\"8\" aria-valuenow=\"3\"><span class=\"ds-tick is-right\"></span><span class=\"ds-tick is-right\"></span><span class=\"ds-tick is-wrong\"></span><span class=\"ds-tick is-current\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span><span class=\"ds-tick\"></span></div>",
+      "css": ".ds-tally { display: flex; align-items: center; justify-content: center; gap: 2px; height: 20px; overflow: hidden; } .ds-tick { flex: 1 1 0; min-width: 2px; max-width: 8px; height: 15px; border-radius: 2px 2px 1px 1px; background: rgba(211,221,202,0.26); transform: rotate(-3deg) scaleY(0.78); transform-origin: bottom center; transition: background 180ms ease, transform 220ms cubic-bezier(0.2,1,0.3,1); } .ds-tick:nth-child(2n) { transform: rotate(2.5deg) scaleY(0.86); } .ds-tick.is-current { background: #f1f5e9; transform: rotate(-2deg) scaleY(1); } .ds-tick.is-right { background: #f2c655; transform: rotate(-3deg) scaleY(1); } .ds-tick.is-wrong { background: #f2705f; transform: rotate(3deg) scaleY(1); }"
+    },
+    {
+      "name": "Chalk Heading",
+      "kind": "custom",
+      "description": "Grain-filled chalk display type, tilted under 1°.",
+      "html": "<h1 class=\"ds-chalk\">Ai đang làm bài?</h1>",
+      "css": ".ds-chalk { margin: 0; font-family: 'Shantell Sans', 'Be Vietnam Pro', ui-rounded, sans-serif; font-size: clamp(2.3rem, 4.6vw, 3.6rem); font-weight: 500; line-height: 1.12; letter-spacing: -0.005em; transform: rotate(-0.6deg); background-color: #f1f5e9; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Slate Held Up",
+    "overview": "The whole interface is one small slate held toward the teacher: deep green stone, a pine frame at the page edge, chalk for both the work and the marking. There are no cards floating on a page, because the page is the board. A child's answer is written in chalk; a right answer is a gold tick stamped over it; a wrong one is a coral cross and the correct product written in blue. The teacher's tab is the same board turned around, with the exercise settings written where the child would write.\n\nMaterials are restrained but real: the slate carries turbulence grain and two blurred eraser sweeps, the pine frame carries a stretched grain, and display type carries the same chalk grain through a clipped texture. Depth comes from inset rings and soft dark shadows, never from coloured halos. Density stays low on the drill — one equation, one keypad, one action — and rises only in the teacher's form and ledger, which are still chalk on the same stone.",
+    "keyCharacteristics": [
+      "One full-viewport slate inside a pine frame, no floating cards.",
+      "Chalk grain on the ground, the frame, and the display face.",
+      "Gold tick, coral cross; blue is annotation, never state.",
+      "Big hand-sized controls (44–48px) and a single obvious action per screen.",
+      "Motion is the chalk itself: a drawn tick, a pressed star, an eraser wipe."
+    ],
+    "rules": [
+      { "name": "The Two Marks Rule", "body": "Only gold says right and only coral says wrong. Blue may annotate or link; it never grades. A new state gets one of the two marks, not a new hue.", "section": "colors" },
+      { "name": "The No Grey Rule", "body": "Secondary text is chalk tinted from the stone, never neutral grey. If it reads grey, it is mixed from the wrong ground.", "section": "colors" },
+      { "name": "The Chalk Grain Rule", "body": "Display type and the slate both carry the grain texture; a flat #f1f5e9 heading on flat #1d332a stone is off-world. Grain is applied as a clipped texture, not as a gradient text fill.", "section": "typography" },
+      { "name": "The One Voice Rule", "body": "Only the chalk face may rotate. Body copy, buttons, labels and table cells stay upright; a tilted form label is a costume.", "section": "typography" },
+      { "name": "The Lip, Not Block Rule", "body": "Depth is a 1–3px lip under a control and a soft shadow below it. A 4px hard offset shadow is a different world; do not import it.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the slate as the only ground; a new section is chalk on the same stone, not a card on top of it.",
+      "Do carry the grain on the ground, the frame, and display type; check that a heading does not render as flat white.",
+      "Do use gold for right/primary and coral for wrong, and reserve blue for links and revealed answers.",
+      "Do keep targets at 44px minimum and the primary action at 48px; a child uses this on a school laptop or a phone.",
+      "Do let the equation stay the largest object, and keep the keypad's bottom above the fold at 1440×900, 1024×700, 390×844 and 360×640.",
+      "Do give every motion a mute/reduce path: the SFX and music toggles, and prefers-reduced-motion collapses animation to 0.01ms."
+    ],
+    "donts": [
+      "Don't use a gradient fill on text; the chalk texture is a clipped grain image, not a gradient.",
+      "Don't add a coloured glow or zero-offset halo to any control; depth is a lip and a soft dark shadow.",
+      "Don't render functional text below 11px; the tagline is 0.7–0.72rem (11.2–11.5px) and never smaller.",
+      "Don't use bounce or elastic easing; state transitions use cubic-bezier(0.2, 1, 0.3, 1) and overshoot only through authored keyframes.",
+      "Don't put a kicker, eyebrow, section number, or badge row above a heading; the heading carries its own weight.",
+      "Don't introduce a mascot, confetti burst, or pastel card grid; the world is a slate and a piece of chalk."
+    ]
+  }
+}

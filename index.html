@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bảng Con — luyện nhân lớp 3</title>
+<meta name="description" content="Luyện nhân số có ba chữ số với số có một chữ số trên bảng con. Cô giáo tạo đề, gửi một link, điểm về Discord.">
+<meta name="theme-color" content="#b07a45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c3129'/%3E%3Cg stroke='%23f0f4e8' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M20 20l24 24M44 20L20 44'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&family=Shantell+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-mark" viewBox="0 0 32 32">
+    <path d="M8.5 8.8c4.4 4.1 8.7 8.3 13.2 12.6M23.6 8.4C18.9 13 14.4 17.6 9.6 22" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-music" viewBox="0 0 24 24">
+    <path d="M9 18V6.4l9-2v11.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="6.4" cy="18" r="2.6" fill="none"/><circle cx="15.4" cy="15.6" r="2.6" fill="none"/>
+  </symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24">
+    <path d="M4 9.6h3.2L12 5.4v13.2L7.2 14.4H4z" fill="none" stroke-linejoin="round"/>
+    <path d="M15.4 9.2a3.9 3.9 0 0 1 0 5.6M18.2 6.6a7.7 7.7 0 0 1 0 10.8" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-muted" viewBox="0 0 24 24">
+    <path d="M4 9.6h3.2L12 5.4v13.2L7.2 14.4H4z" fill="none" stroke-linejoin="round"/>
+    <path d="M15.4 9.4l4.8 5.2M20.2 9.4l-4.8 5.2" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24">
+    <rect x="8.6" y="8.6" width="10.8" height="10.8" rx="2.4" fill="none"/>
+    <path d="M15.4 5.4H6.8a1.4 1.4 0 0 0-1.4 1.4v9" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24">
+    <path d="M5 12h13M13.6 6.6L19 12l-5.4 5.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-hook" viewBox="0 0 24 24">
+    <path d="M10.2 13.8a3.4 3.4 0 0 1 4.8 0l2.4 2.4a3.4 3.4 0 0 1-4.8 4.8l-1.4-1.4" fill="none" stroke-linecap="round"/>
+    <path d="M13.8 10.2a3.4 3.4 0 0 1-4.8 0L6.6 7.8a3.4 3.4 0 0 1 4.8-4.8l1.4 1.4" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-eraser" viewBox="0 0 24 24">
+    <path d="M4.4 15.6l7.8-7.8a2 2 0 0 1 2.8 0l3.2 3.2a2 2 0 0 1 0 2.8l-5.2 5.2H8.2z" fill="none" stroke-linejoin="round"/>
+    <path d="M9.6 9.6l6.2 6.2M13.2 19h6.4" fill="none" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="room">
+  <div class="board">
+
+    <header class="topbar">
+      <a class="brand" href="#lam-bai" data-goto="play">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-mark"/></svg>
+        <span class="brand-text">
+          <span class="brand-name">bảng con</span>
+          <span class="brand-sub">toán nhân · lớp 3</span>
+        </span>
+      </a>
+
+      <nav class="tabs" role="tablist" aria-label="Trang">
+        <button class="tab" id="tab-play" role="tab" aria-controls="view-play" aria-selected="true">Làm bài</button>
+        <button class="tab" id="tab-teacher" role="tab" aria-controls="view-teacher" aria-selected="false" tabindex="-1">Cô giáo</button>
+      </nav>
+
+      <div class="sound">
+        <button class="iconbtn" id="toggle-music" type="button" aria-pressed="true" aria-label="Nhạc nền" title="Nhạc nền">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-music"/></svg>
+        </button>
+        <button class="iconbtn" id="toggle-sfx" type="button" aria-pressed="true" aria-label="Tiếng đúng sai" title="Tiếng đúng sai">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-speaker"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage">
+
+      <!-- ============ LÀM BÀI ============ -->
+      <section class="view" id="view-play" role="tabpanel" aria-labelledby="tab-play">
+
+        <div class="panel gate" id="gate">
+          <h1 class="chalk display">Ai đang làm bài?</h1>
+          <p class="lede" id="gate-meta">10 phép tính · máy ra đề</p>
+          <form class="nameform" id="gate-form" novalidate>
+            <label for="name">Tên của em</label>
+            <input id="name" name="name" type="text" maxlength="24" autocomplete="off" spellcheck="false" placeholder="viết tên lên bảng" required>
+            <button class="btn btn--primary btn--wide" type="submit">Bắt đầu</button>
+          </form>
+          <p class="hint">Cô giáo chưa giao đề? <button class="linkbtn" type="button" data-goto="teacher">Tạo đề ở trang Cô giáo</button></p>
+        </div>
+
+        <div class="panel quiz" id="quiz" hidden>
+          <div class="quiz-top">
+            <p class="step">Câu <b id="q-index">1</b><span class="slash">/</span><b id="q-total">10</b></p>
+            <div class="tally" role="progressbar" aria-label="Tiến độ" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="meter"></div>
+            <p class="score-mini"><b id="q-score">0</b> đúng</p>
+          </div>
+
+          <div class="calc" id="calc">
+            <p class="screen-reader-only" id="eq-sr">214 nhân 3</p>
+            <div class="calc-stack" aria-hidden="true">
+              <span class="calc-num" id="num-a">214</span>
+              <span class="calc-mul"><span class="calc-op">×</span><span id="num-b">3</span></span>
+              <span class="calc-rule"></span>
+              <span class="calc-answer">
+                <input class="slot" id="answer" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="4" aria-label="Kết quả phép tính" aria-describedby="eq-sr" enterkeyhint="done">
+              </span>
+            </div>
+            <svg class="stamp" id="stamp" viewBox="0 0 120 120" aria-hidden="true">
+              <path d="M60 8 L73.2 44.6 L112 45.6 L81.2 68.4 L92.6 105.6 L60 83.2 L27.4 105.9 L38.9 68.6 L8 44.9 L46.7 44.6 Z"/>
+            </svg>
+            <svg class="mark" id="mark" viewBox="0 0 120 120" aria-hidden="true">
+              <path class="mark-path" id="mark-path" d=""/>
+            </svg>
+          </div>
+
+          <p class="feedback" id="feedback" aria-live="polite"><span class="screen-reader-only">Nhập kết quả rồi bấm Kiểm tra.</span></p>
+
+          <div class="answerarea">
+            <div class="keypad" id="keypad"></div>
+            <button class="btn btn--primary btn--next" id="next" type="button" hidden>Câu tiếp theo <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+
+        <div class="panel result" id="result" hidden>
+          <h1 class="chalk display" id="result-head">Xong rồi!</h1>
+          <p class="result-name" id="result-name">—</p>
+          <p class="result-session" id="result-session"></p>
+
+          <div class="scoreline">
+            <p class="score-big"><span class="chalk" id="result-correct">8</span><span class="score-of">/<span id="result-total">10</span></span></p>
+            <p class="score-note" id="result-note">—</p>
+          </div>
+
+          <div class="stars" id="stars" aria-hidden="true"></div>
+
+          <dl class="result-facts">
+            <div><dt>Thời gian</dt><dd id="result-time">1 phút 40 giây</dd></div>
+            <div><dt>Đã gửi</dt><dd id="result-sent">đang gửi…</dd></div>
+          </dl>
+
+          <div class="misses" id="misses" hidden>
+            <h2>Cùng xem lại</h2>
+            <ul id="misses-list"></ul>
+          </div>
+
+          <div class="result-actions">
+            <button class="btn btn--primary" id="again" type="button">Làm lại</button>
+            <button class="btn" id="send-again" type="button">Gửi lại điểm</button>
+          </div>
+          <p class="hint" id="result-hint"></p>
+        </div>
+      </section>
+
+      <!-- ============ CÔ GIÁO ============ -->
+      <section class="view" id="view-teacher" role="tabpanel" aria-labelledby="tab-teacher" hidden>
+        <div class="panel setup">
+          <h1 class="chalk display">Chuẩn bị đề</h1>
+          <p class="lede">Chọn số phép tính và cách ra đề, rồi gửi một link cho cả lớp.</p>
+
+          <form id="setup-form" novalidate>
+            <fieldset class="field">
+              <legend>Số phép tính</legend>
+              <div class="seg" id="count-seg" role="group" aria-label="Số phép tính">
+                <button type="button" class="seg-item" data-count="5">5</button>
+                <button type="button" class="seg-item" data-count="10">10</button>
+                <button type="button" class="seg-item" data-count="15">15</button>
+                <button type="button" class="seg-item" data-count="20">20</button>
+                <span class="seg-other">
+                  <label for="count-custom">khác</label>
+                  <input id="count-custom" type="number" min="3" max="40" step="1" inputmode="numeric" value="10">
+                </span>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Cách ra đề</legend>
+              <div class="radios">
+                <label class="radio">
+                  <input type="radio" name="mode" value="r" checked>
+                  <span>Máy ra đề ngẫu nhiên</span>
+                </label>
+                <label class="radio">
+                  <input type="radio" name="mode" value="f">
+                  <span>Cô nhập đề có sẵn</span>
+                </label>
+              </div>
+              <div class="manual" id="manual-wrap" hidden>
+                <label for="manual">Mỗi dòng một phép tính, ví dụ <b>214 × 3</b></label>
+                <textarea id="manual" rows="4" spellcheck="false" placeholder="214 × 3&#10;307 × 4&#10;128 × 9"></textarea>
+                <p class="hint" id="manual-status" role="status">Chưa có phép tính nào.</p>
+              </div>
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Buổi học</legend>
+              <label for="session">Tên buổi, hiện trong tin nhắn Discord</label>
+              <input id="session" type="text" maxlength="60" placeholder="Lớp 3A · thứ Ba">
+            </fieldset>
+
+            <fieldset class="field">
+              <legend>Gửi điểm về Discord</legend>
+              <label for="webhook">Webhook của kênh điểm</label>
+              <input id="webhook" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://discord.com/api/webhooks/…">
+              <p class="hint">Kênh Discord → <b>Sửa kênh</b> → <b>Tích hợp</b> → <b>Webhook</b> → <b>Sao chép URL</b>.</p>
+              <p class="note-warn">Ai mở link bài học cũng đọc được webhook này. Cô nên tạo webhook riêng cho kênh điểm và đổi nếu link bị phát tán.</p>
+              <button class="btn btn--small" id="test-webhook" type="button">Gửi thử một tin</button>
+              <p class="hint" id="test-status" role="status"></p>
+            </fieldset>
+
+            <div class="preview">
+              <div class="preview-head">
+                <p>Đề sẽ giao <b id="preview-count">10</b> phép tính</p>
+                <button class="linkbtn" id="reroll-preview" type="button">Đổi đề mẫu</button>
+              </div>
+              <ol class="preview-list" id="preview-list"></ol>
+            </div>
+
+            <button class="btn btn--primary btn--wide" id="make-link" type="submit">Tạo link cho học sinh</button>
+            <p class="hint" id="setup-status" role="status"></p>
+          </form>
+
+          <div class="linkbox" id="linkbox" hidden>
+            <label for="share-link">Link gửi học sinh</label>
+            <div class="linkrow">
+              <input id="share-link" type="text" readonly>
+              <button class="btn" id="copy-link" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg>
+                <span>Sao chép</span>
+              </button>
+            </div>
+            <p class="hint">Dán vào nhóm lớp. Học sinh mở là làm được ngay, không cần đăng nhập.</p>
+            <a class="linkbtn" id="open-link" target="_blank" rel="noopener">Mở thử link này</a>
+          </div>
+        </div>
+
+        <div class="panel ledger">
+          <div class="ledger-head">
+            <h2 class="chalk">Sổ điểm trên máy này</h2>
+            <button class="linkbtn" id="clear-results" type="button">Xoá sổ</button>
+          </div>
+          <p class="hint">Học sinh làm xong là tự gửi một tin về Discord. Sổ này giữ kết quả của những máy đã làm bài tại đây, để cô gửi gộp một lần.</p>
+          <div class="tablewrap">
+            <table id="results-table">
+              <thead><tr><th scope="col">Học sinh</th><th scope="col">Đúng</th><th scope="col">Thời gian</th><th scope="col">Lúc</th></tr></thead>
+              <tbody id="results-body"></tbody>
+            </table>
+            <p class="empty" id="results-empty">Chưa có ai làm bài trên máy này.</p>
+          </div>
+          <button class="btn" id="send-summary" type="button" disabled>Gửi tổng hợp về Discord</button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="foot">
+      <span>Bảng Con · luyện nhân số có ba chữ số với số có một chữ số</span>
+      <span class="foot-dot" aria-hidden="true">·</span>
+      <span>không cần đăng nhập, không lưu gì ngoài tên em nhập</span>
+    </footer>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
